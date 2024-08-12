@@ -2,7 +2,8 @@
 
 1. What is AVD-Helper?
 2. What is AVD-Helper For?
-3. How does AVD-Helper Work?
+3. How Does AVD-Helper Work?
+4. What Topologies are Included in AVD-Helper?
 
 ## What is AVD-Helper?
 AVD-Helper is a Python-based automation tool designed to automate the deployment of network topologies based on Arista Validated Designs (AVD). This script automates the process of setting up a Containerlab environment, deploying AVD-based topologies, and integrating with Arista CloudVision Portal (CVP) for device management and configuration. By simplifying these complex tasks into a series of automated steps, AVD-Helper enables network engineers to quickly setup a lab for testing using a relatively small footprint.
@@ -12,3 +13,14 @@ AVD-Helper is primarily intended for network engineers and architects who work w
 
 ## How Does AVD-Helper Work?
 AVD-Helper automates the deployment of AVD-based topologies by following a logical workflow. The script begins by installing all the necessary software and components required for a Containerlab deployment. Once the prerequisites are met, it presents the user with deployment options. After the user selects an option, AVD-Helper deploys the chosen Containerlab topology. It then registers the devices with Arista CloudVision Portal (CVP) and organizes them into the appropriate containers. Following this, AVD-Helper generates and applies configuration templates using Ansible, tailored to the selected topology type (single-l3ls or dual-l3ls). Finally, it configures the host machines within the network, ensuring that the entire topology is fully operational and ready for testing or production. Progress animations guide the user through each stage of the deployment, providing clear feedback.
+
+## What Topologies are Included in AVD-Helper?
+Right now, AVD-Helper contains two different topology options, however more will be added in the near future.
+
+### Single DC Topology
+![topology drawio](https://github.com/user-attachments/assets/335aa9a0-0c19-4d2f-95ab-4dee5030ed8d)
+The Single DC Topology in AVD-Helper is designed to simulate a basic single data center L3 Leaf-Spine architecture. This topology includes:
+2 Spine Switches
+2 Leaf Switch Pairs (MLAG)
+2 Alpine Linux Hosts
+This topology serves as a foundation for deploying Arista Validated Designs (AVD) within a single data center environment, making it an essential component for network automation and testing scenarios.
