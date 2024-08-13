@@ -27,3 +27,11 @@ To clone the AVD-Helper repository to your host, you can use the 'git clone' com
 cd ~
 git clone https://github.com/CameronPrior/avd-clab.git
 ```
+
+## Running the Script
+After you have cloned the repo, you can run the script for the first time
+
+```
+cd avd-helper
+sudo python3 avd_helper.py
+```
