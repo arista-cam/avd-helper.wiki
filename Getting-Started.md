@@ -19,3 +19,8 @@ If your host doesnt already have Python installed, you can install it using the 
 `sudo apt install python3`
 3. Verify the install was successful <br>
 `python3 --version`
+
+## Cloning the AVD-Helper Repository
+To clone the AVD-Helper repository to your host, you can use the 'git clone' command
+`cd ~
+git clone https://github.com/CameronPrior/avd-helper.git`
