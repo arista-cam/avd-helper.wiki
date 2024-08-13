@@ -24,6 +24,8 @@ The Single DC Topology in AVD-Helper is designed to simulate a basic single data
 * 2 Leaf Switch Pairs (MLAG)
 * 2 Alpine Linux Hosts
 
+***
+
 ### Dual DC Topology
 ![avd-helper-dual-dc](https://github.com/user-attachments/assets/c3e3fbf3-cc78-4f02-b375-02fb396b1a8d)
 The Dual DC Topology in AVD-Helper is designed to simulate 2 L3 Leaf-Spine data centers with a Data Center Interconnect providing routing between both environments. This topology includes:
