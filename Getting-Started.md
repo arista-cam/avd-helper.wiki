@@ -13,9 +13,9 @@ The Dual DC Topology will consume around 22GB of RAM
 ## Installing Python
 If your host doesnt already have Python installed, you can install it using the following command.
 
-1. Update the package list
+1. Update the package list <br>
 `sudo apt update`
-2. Install Python using APT
+2. Install Python using APT <br>
 `sudo apt install python3`
-3. Verify the install was successful
+3. Verify the install was successful <br>
 `python3 --version`
