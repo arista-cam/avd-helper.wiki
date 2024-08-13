@@ -24,4 +24,10 @@ The Single DC Topology in AVD-Helper is designed to simulate a basic single data
 * 2 Leaf Switch Pairs (MLAG)
 * 2 Alpine Linux Hosts
 
-This topology serves as a foundation for deploying Arista Validated Designs (AVD) within a single data center environment, making it an essential component for network automation and testing scenarios.
+### Dual DC Topology
+![avd-helper-dual-dc](https://github.com/user-attachments/assets/c3e3fbf3-cc78-4f02-b375-02fb396b1a8d)
+The Dual DC Topology in AVD-Helper is designed to simulate 2 L3 Leaf-Spine data centers with a Data Center Interconnect providing routing between both environments. This topology includes:
+* 4 Spine Switches
+* 4 Leaf Switch Pairs (MLAG)
+* 4 Alpine Linux Hosts
+* A DCI between dc1-leaf2a/2b and dc2-leaf2a/2b
