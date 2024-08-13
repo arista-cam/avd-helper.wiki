@@ -17,3 +17,5 @@
 | dc1-leaf2b | Ethernet2 | 10.255.255.15/31 | dc1-spine2 | Ethernet4 | 10.255.255.14/31 |
 
 ## BGP Information
+[![avd-helper-single-bgp-overlay](https://github.com/user-attachments/assets/9af823ef-9701-43cf-a8ad-f279d3f52d4d)](https://github.com/user-attachments/assets/9af823ef-9701-43cf-a8ad-f279d3f52d4d)
+[![avd-helper-single-bgp-underlay](https://github.com/user-attachments/assets/6c46e1a1-2ed2-4e25-8065-25b8b0f03393)](https://github.com/user-attachments/assets/6c46e1a1-2ed2-4e25-8065-25b8b0f03393)
