@@ -22,7 +22,7 @@ Arista's AVD Collection
 
 The Single DC topology will consume around 10GB of RAM <br>
 The Dual DC Topology will consume around 22GB of RAM <br>
-You could get away running the Single DC on 16Gb however you wont be able to run the Dual DC topology. <br>
+You could get away running the Single DC on 16Gb however you wont be able to run the Dual DC topology.
 ContainerLab doesnt inform you that you are out of memory, it just hangs. <br>
 I have included a RAM check in the script and if you attempt to run a topology with less than the minimum amount of RAM required, the script will stop you.
 
