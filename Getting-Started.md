@@ -25,5 +25,5 @@ To clone the AVD-Helper repository to your host, you can use the 'git clone' com
 
 ```
 cd ~
-git clone
+git clone https://github.com/CameronPrior/avd-clab.git
 ```
