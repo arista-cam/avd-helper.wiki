@@ -65,4 +65,5 @@ sudo python3 avd_helper.py
 
 You will now see the script running through checking the system for the required software <br>
 If the software is not found, the script will automatically install it and then restart itself.
+The script will also import any cEOS-lab.tar files located in the EOS folder as a docker image to be used by ContainerLab
 
