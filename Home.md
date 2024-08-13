@@ -18,9 +18,9 @@ AVD-Helper automates the deployment of AVD-based topologies by following a logic
 Right now, AVD-Helper contains two different topology options, however more will be added in the near future.
 
 ### Single DC Topology
-![topology drawio](https://github.com/user-attachments/assets/335aa9a0-0c19-4d2f-95ab-4dee5030ed8d)
+![avd-helper-single-dc](https://github.com/user-attachments/assets/210a22ac-ac82-4236-8884-639db87c5184)
 The Single DC Topology in AVD-Helper is designed to simulate a basic single data center L3 Leaf-Spine architecture. This topology includes:
-2 Spine Switches
-2 Leaf Switch Pairs (MLAG)
-2 Alpine Linux Hosts
+* 2 Spine Switches
+* 2 Leaf Switch Pairs (MLAG)
+* 2 Alpine Linux Hosts
 This topology serves as a foundation for deploying Arista Validated Designs (AVD) within a single data center environment, making it an essential component for network automation and testing scenarios.
