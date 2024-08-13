@@ -16,7 +16,7 @@ If your host doesnt already have Python installed, you can install it using the 
 ### Debian
 > 1. Update the packages list <br>
 `sudo apt update`
-> 2. Install Python using Apt
-`sudo apt install python3
->3. Verify the install
+> 2. Install Python using Apt <br>
+`sudo apt install python3`
+>3. Verify the install <br>
 `python3 --version`
