@@ -23,4 +23,5 @@ The Single DC Topology in AVD-Helper is designed to simulate a basic single data
 * 2 Spine Switches
 * 2 Leaf Switch Pairs (MLAG)
 * 2 Alpine Linux Hosts
+
 This topology serves as a foundation for deploying Arista Validated Designs (AVD) within a single data center environment, making it an essential component for network automation and testing scenarios.
