@@ -10,4 +10,8 @@
 The Single DC topology will consume around 10GB of RAM <br>
 The Dual DC Topology will consume around 22GB of RAM
 
-## Getting Python
+## Installing Python
+If your host doesnt already have Python installed, you can install it using the following command.
+
+> 1. Update the packages list
+`sudo apt update`
