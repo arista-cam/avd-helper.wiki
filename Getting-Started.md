@@ -51,6 +51,10 @@ cd ~
 git clone https://github.com/CameronPrior/avd-clab.git
 ```
 
+## Importing a cEOS Image
+In order for the script to actually deploy something, there needs to be a valid cEOS-lab.tar file in the EOS folder.
+So before running the script, make sure you have copied the tar file into the EOS folder using SCP/FTP/Samba/etc...
+
 ## Running the Script
 After you have cloned the repo, you can run the script for the first time
 
@@ -61,3 +65,4 @@ sudo python3 avd_helper.py
 
 You will now see the script running through checking the system for the required software <br>
 If the software is not found, the script will automatically install it and then restart itself.
+
