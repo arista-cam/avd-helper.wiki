@@ -35,3 +35,6 @@ After you have cloned the repo, you can run the script for the first time
 cd avd-helper
 sudo python3 avd_helper.py
 ```
+
+You will now see the script running through checking the system for the required software <br>
+If the software is not found, the script will automatically install it and then restart itself.
