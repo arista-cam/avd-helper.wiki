@@ -1,9 +1,9 @@
 ![avd-helper-high-resolution-logo](https://github.com/user-attachments/assets/19d6f41b-7ece-4eae-9d66-228792df7de7)
 
-1. What is AVD-Helper?
-2. What is AVD-Helper For?
-3. How Does AVD-Helper Work?
-4. What Topologies are Included in AVD-Helper?
+1. [What is AVD-Helper?](https://github.com/CameronPrior/avd-clab/wiki#what-is-avd-helper)
+2. [What is AVD-Helper For?](https://github.com/CameronPrior/avd-clab/wiki#what-is-avd-helper-for)
+3. [How Does AVD-Helper Work?](https://github.com/CameronPrior/avd-clab/wiki#how-does-avd-helper-work)
+4. [What Topologies are Included in AVD-Helper?](https://github.com/CameronPrior/avd-clab/wiki#what-topologies-are-included-in-avd-helper)
 
 ## What is AVD-Helper?
 AVD-Helper is a Python-based automation tool designed to automate the deployment of network topologies based on Arista Validated Designs (AVD). This script automates the process of setting up a Containerlab environment, deploying AVD-based topologies, and integrating with Arista CloudVision Portal (CVP) for device management and configuration. By simplifying these complex tasks into a series of automated steps, AVD-Helper enables network engineers to quickly setup a lab for testing using a relatively small footprint.
