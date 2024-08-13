@@ -4,6 +4,7 @@
 ## Point-To-Point Links
 [![avd-helper-single-peer-link](https://github.com/user-attachments/assets/32b7c920-20c9-4c8a-9aa3-e12f0326124b)](https://github.com/user-attachments/assets/d9d90dc8-4ac7-4950-a9bc-2561b6a436a4)
 
+### Node Allocation Table
 | Node | Node Interface | Node IP Address | Peer Node | Peer Interface | Peer IP Address |
 | ---- | -------------- | --------------- | --------- | -------------- | --------------- |
 | dc1-leaf1a | Ethernet1 | 10.255.255.1/31 | dc1-spine1 | Ethernet1 | 10.255.255.0/31 |
