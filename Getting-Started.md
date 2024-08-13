@@ -7,7 +7,7 @@
 ## Host Requirements
 * 32GB Ram Minimum 
 
-The Single DC topology will consume around 10GB of RAM </br>
+The Single DC topology will consume around 10GB of RAM <br>
 The Dual DC Topology will consume around 22GB of RAM
 
 ## Getting Python
