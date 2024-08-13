@@ -1,5 +1,3 @@
-## Contents
-
 ## Prerequisites
 * A Debian/Ubuntu/Linux Mint instance
 * Python3 (Version 3.12 recommended)
