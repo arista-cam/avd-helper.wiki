@@ -21,6 +21,6 @@ If your host doesnt already have Python installed, you can install it using the 
 `python3 --version`
 
 ## Cloning the AVD-Helper Repository
-To clone the AVD-Helper repository to your host, you can use the 'git clone' command
-`cd ~
+To clone the AVD-Helper repository to your host, you can use the 'git clone' command <br>
+`cd ~ <br>
 git clone https://github.com/CameronPrior/avd-helper.git`
