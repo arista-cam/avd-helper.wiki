@@ -12,11 +12,17 @@ The Dual DC Topology will consume around 22GB of RAM
 If your host doesnt already have Python installed, you can install it using the following command.
 
 1. Update the package list <br>
-`sudo apt update`
+```
+sudo apt update
+```
 2. Install Python using APT <br>
-`sudo apt install python3`
+```
+sudo apt install python3
+```
 3. Verify the install was successful <br>
-`python3 --version`
+```
+python3 --version
+```
 
 ## Cloning the AVD-Helper Repository
 To clone the AVD-Helper repository to your host, you can use the 'git clone' command <br>
