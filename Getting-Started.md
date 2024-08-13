@@ -13,10 +13,9 @@ The Dual DC Topology will consume around 22GB of RAM
 ## Installing Python
 If your host doesnt already have Python installed, you can install it using the following command.
 
-### Debian
-> 1. Update the packages list <br>
+1. Update the package list
 `sudo apt update`
-> 2. Install Python using Apt <br>
+2. Install Python using APT
 `sudo apt install python3`
->3. Verify the install <br>
+3. Verify the install was successful
 `python3 --version`
