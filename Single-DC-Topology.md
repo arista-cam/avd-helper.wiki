@@ -4,9 +4,11 @@ The drawing below shows the physical topology used for the Single DC Lab
 
 
 ## Point-To-Point Links
+/31 Addresses are used to create the Point-to-Point (P2P) links required for the L3LS topology
 [![avd-helper-single-p2p-link](https://github.com/user-attachments/assets/3f528bb3-6b00-48b9-b21d-7ee3870e8322)](https://github.com/user-attachments/assets/3f528bb3-6b00-48b9-b21d-7ee3870e8322)
 
 ### Node Allocation Table
+The table below shows the break down of each P2P link and associated addressing
 | Node | Node Interface | Node IP Address | Peer Node | Peer Interface | Peer IP Address |
 | ---- | -------------- | --------------- | --------- | -------------- | --------------- |
 | dc1-leaf1a | Ethernet1 | 10.255.255.1/31 | dc1-spine1 | Ethernet1 | 10.255.255.0/31 |
@@ -24,6 +26,7 @@ The drawing below shows the physical topology used for the Single DC Lab
 [![avd-helper-single-bgp-underlay](https://github.com/user-attachments/assets/6c46e1a1-2ed2-4e25-8065-25b8b0f03393)](https://github.com/user-attachments/assets/6c46e1a1-2ed2-4e25-8065-25b8b0f03393)
 
 ### BGP Underlay
+iBGP is used between Leaf pairs to allow for EVPN to stay up in the event of a P2P link failure
 [![avd-helper-single-bgp-overlay](https://github.com/user-attachments/assets/9af823ef-9701-43cf-a8ad-f279d3f52d4d)](https://github.com/user-attachments/assets/9af823ef-9701-43cf-a8ad-f279d3f52d4d)
 
 
