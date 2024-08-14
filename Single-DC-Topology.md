@@ -33,7 +33,8 @@ Loopback0 Interfaces are used to create the EVPN overlay
 
 ## Management Information
 The Management0 interface on each device connects back to the ceos_clab Docker Bridge, this interface is used to connect to CVP
-[![avd-helper-single-management](https://github.com/user-attachments/assets/85ac1fd4-ce19-4757-b058-d9810ed814b4)](https://github.com/user-attachments/assets/85ac1fd4-ce19-4757-b058-d9810ed814b4)
+[![avd-helper-single-management](https://github.com/user-attachments/assets/60705c8e-e4dd-4478-9418-80a19a13d0d7)](https://github.com/user-attachments/assets/60705c8e-e4dd-4478-9418-80a19a13d0d7)
+
 
 
 ## Client VLAN Information
