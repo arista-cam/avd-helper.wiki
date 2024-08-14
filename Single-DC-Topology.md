@@ -22,11 +22,12 @@ The table below shows the break down of each P2P link and associated addressing
 
 
 ## BGP Information
-### BGP Overlay
+### BGP Underlay
 iBGP is used between Leaf pairs to allow for EVPN to stay up in the event of a P2P link failure
 [![avd-helper-single-bgp-underlay](https://github.com/user-attachments/assets/6c46e1a1-2ed2-4e25-8065-25b8b0f03393)](https://github.com/user-attachments/assets/6c46e1a1-2ed2-4e25-8065-25b8b0f03393)
 
-### BGP Underlay
+### BGP Overlay
+Loopback0 Interfaces are used to create the EVPN overlay
 [![avd-helper-single-bgp-overlay](https://github.com/user-attachments/assets/9af823ef-9701-43cf-a8ad-f279d3f52d4d)](https://github.com/user-attachments/assets/9af823ef-9701-43cf-a8ad-f279d3f52d4d)
 
 
