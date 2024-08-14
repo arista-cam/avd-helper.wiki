@@ -31,4 +31,5 @@ iBGP is used between Leaf pairs to allow for EVPN to stay up in the event of a P
 
 
 ## Management Information
+[![avd-helper-single-management](https://github.com/user-attachments/assets/e164b271-b1f0-4b45-bfb7-636d55cd9cf6)](https://github.com/user-attachments/assets/e164b271-b1f0-4b45-bfb7-636d55cd9cf6)
 
