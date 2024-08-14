@@ -38,5 +38,6 @@ The Management0 interface on each device connects back to the ceos_clab Docker B
 
 
 ## Client VLAN Information
-NIC Teaming is automatically configured by the script, the clients are ready for use as soon at the topology is up
+The clients are configured to be in a different VLAN in the same VRF
+This allows for IPERF VXLAN demonstrations
 [![avd-helper-single-vlans](https://github.com/user-attachments/assets/eb694110-4770-48c5-bd22-5a5ca1b32b23)](https://github.com/user-attachments/assets/eb694110-4770-48c5-bd22-5a5ca1b32b23)
