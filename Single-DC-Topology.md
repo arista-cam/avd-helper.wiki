@@ -5,7 +5,8 @@ The drawing below shows the physical topology used for the Single DC Lab
 
 ## Point-To-Point Links
 /31 Addresses are used to create the Point-to-Point (P2P) links required for the L3LS topology
-[![single_dc_p2p](https://github.com/user-attachments/assets/3f8559fc-2e23-49b3-8e3e-86abbdbcb282)](https://github.com/user-attachments/assets/3f8559fc-2e23-49b3-8e3e-86abbdbcb282)
+[![single_dc_p2p](https://github.com/user-attachments/assets/d41ba758-303e-446b-a333-c4532b09b4ab)](https://github.com/user-attachments/assets/d41ba758-303e-446b-a333-c4532b09b4ab)
+
 
 
 ### Node Allocation Table
@@ -30,13 +31,15 @@ iBGP is used between Leaf pairs to allow for EVPN to stay up in the event of a P
 
 ### BGP Overlay
 Loopback0 Interfaces are used to create the EVPN overlay
-[![single_dc_bgp_overlay](https://github.com/user-attachments/assets/c4724dfa-1d27-4976-8198-d14081814a5b)](https://github.com/user-attachments/assets/c4724dfa-1d27-4976-8198-d14081814a5b)
+[![single_dc_bgp_overlay](https://github.com/user-attachments/assets/e2093202-c0e1-4a95-b890-bbf8ebe3c572)](https://github.com/user-attachments/assets/e2093202-c0e1-4a95-b890-bbf8ebe3c572)
+
 
 
 
 ## Management Information
 The Management0 interface on each device connects back to the ceos_clab Docker Bridge, this interface is used to connect to CVP
-[![single_dc_management](https://github.com/user-attachments/assets/1c0194ee-7876-444e-a11e-8119e41bb128)](https://github.com/user-attachments/assets/1c0194ee-7876-444e-a11e-8119e41bb128)
+[![single_dc_management](https://github.com/user-attachments/assets/be5625be-2191-4a70-bd48-b8a0f4060fdf)](https://github.com/user-attachments/assets/be5625be-2191-4a70-bd48-b8a0f4060fdf)
+
 
 
 
