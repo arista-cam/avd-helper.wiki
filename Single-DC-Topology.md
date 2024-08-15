@@ -5,7 +5,7 @@ The drawing below shows the physical topology used for the Single DC Lab
 
 ## Point-To-Point Links
 /31 Addresses are used to create the Point-to-Point (P2P) links required for the L3LS topology
-[![single_dc_p2p](https://github.com/user-attachments/assets/c3306ac3-d264-4582-935c-450d47384f47)](https://github.com/user-attachments/assets/c3306ac3-d264-4582-935c-450d47384f47)
+[![single_dc_p2p](https://github.com/user-attachments/assets/3f8559fc-2e23-49b3-8e3e-86abbdbcb282)](https://github.com/user-attachments/assets/3f8559fc-2e23-49b3-8e3e-86abbdbcb282)
 
 
 ### Node Allocation Table
