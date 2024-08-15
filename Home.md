@@ -18,7 +18,7 @@ AVD-Helper automates the deployment of AVD-based topologies by following a logic
 Right now, AVD-Helper contains two different topology options, however more will be added in the near future.
 
 ### Single DC Topology
-![avd-helper-single-dc](https://github.com/user-attachments/assets/9d545cbc-0817-4152-ac6d-8870d9cdfae2)
+
 The Single DC Topology in AVD-Helper is designed to simulate a basic single data center L3 Leaf-Spine architecture. This topology includes:
 * 2 Spine Switches
 * 2 Leaf Switch Pairs (MLAG)
