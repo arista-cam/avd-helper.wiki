@@ -1,4 +1,4 @@
-![avd-helper-high-resolution-logo-small](https://github.com/user-attachments/assets/b32463f2-295c-4121-af14-d3abf2ec3b2d)
+![avd-helper-high-resolution-logo-small](https://github.com/user-attachments/assets/d9db0072-546f-4cb7-90d2-b33b00c13033)
 
 1. [What is AVD-Helper?](https://github.com/CameronPrior/avd-clab/wiki#what-is-avd-helper)
 2. [What is AVD-Helper For?](https://github.com/CameronPrior/avd-clab/wiki#what-is-avd-helper-for)
