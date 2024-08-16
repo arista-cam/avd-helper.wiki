@@ -1,1 +1,0 @@
--[1. Home](https://github.com/CameronPrior/avd-helper/wiki/1.-Home)
