@@ -1,5 +1,28 @@
-# Getting Started
+# Contents
+- Getting Started
+-- Prerequisites
+-- Host Requirements
+-- Installing Python
+-- Cloning the AVD-Helper Repository
+-- Importing a cEOS Image
+-- Running the Script
+- First Time Running
+-- CVP Instance Information
+-- Creating a CVP Service Account
+-- DNS and NTP Servers
+- Deploying and Destroying Labs
+-- Lab Options
+-- Lab Deployment
+-- Destroy a Lab
+- Viewing AVD Generated Documentation
+-- AVD Documentation
+-- Document Hosting Container
+-- Accessing the Documentation
+- Factory Reset
 
+***
+
+# Getting Started
 ## Prerequisites
 * A Debian/Ubuntu/Linux Mint instance
 * Python3 (Version 3.12 recommended)
