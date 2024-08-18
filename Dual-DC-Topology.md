@@ -18,7 +18,7 @@ The drawing below shows the physical topology used for the Dual DC Lab
 /31 Addresses are used to create the Point-to-Point (P2P) links required for the L3LS topology
 [![dual_dc_p2p](https://github.com/user-attachments/assets/194ba6dd-5b94-46d5-91d8-328196100a9b)](https://github.com/user-attachments/assets/194ba6dd-5b94-46d5-91d8-328196100a9b)
 
-### Point-To-Point Links Node Allocation
+### Node Allocation Table
 | Node | Node Interface | Node IP Address | Peer Node | Peer Interface | Peer IP Address |
 | ---- | -------------- | --------------- | --------- | -------------- | --------------- |
 | dc1-leaf1a | Ethernet1 | 10.255.255.1/31 | dc1-spine1 | Ethernet1 | 10.255.255.0/31 |
