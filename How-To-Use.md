@@ -1,6 +1,6 @@
 # Contents
 [Getting Started](https://github.com/CameronPrior/avd-helper/wiki/How-To-Use#getting-started) <br>
-<nbsp>[Prerequisites](https://github.com/CameronPrior/avd-helper/wiki/How-To-Use#prerequisites) <br>
+&nbsp;&nbsp;[Prerequisites](https://github.com/CameronPrior/avd-helper/wiki/How-To-Use#prerequisites) <br>
   [Host Requirements](https://github.com/CameronPrior/avd-helper/wiki/How-To-Use#host-requirements) <br>
   [Installing Python](https://github.com/CameronPrior/avd-helper/wiki/How-To-Use#installing-python) <br>
   [Cloning the AVD-Helper Repository](https://github.com/CameronPrior/avd-helper/wiki/How-To-Use#cloning-the-avd-helper-repository) <br>
