@@ -1,24 +1,24 @@
 # Contents
-- Getting Started
--- Prerequisites
--- Host Requirements
--- Installing Python
--- Cloning the AVD-Helper Repository
--- Importing a cEOS Image
--- Running the Script
-- First Time Running
--- CVP Instance Information
--- Creating a CVP Service Account
--- DNS and NTP Servers
-- Deploying and Destroying Labs
--- Lab Options
--- Lab Deployment
--- Destroy a Lab
-- Viewing AVD Generated Documentation
--- AVD Documentation
--- Document Hosting Container
--- Accessing the Documentation
-- Factory Reset
+- Getting Started <br>
+-- Prerequisites <br>
+-- Host Requirements <br>
+-- Installing Python <br>
+-- Cloning the AVD-Helper Repository <br>
+-- Importing a cEOS Image <br>
+-- Running the Script <br>
+- First Time Running <br>
+-- CVP Instance Information <br>
+-- Creating a CVP Service Account <br>
+-- DNS and NTP Servers <br>
+- Deploying and Destroying Labs <br>
+-- Lab Options <br>
+-- Lab Deployment <br>
+-- Destroy a Lab <br>
+- Viewing AVD Generated Documentation <br>
+-- AVD Documentation <br>
+-- Document Hosting Container <br>
+-- Accessing the Documentation <br>
+- Factory Reset <br>
 
 ***
 
