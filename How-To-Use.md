@@ -150,6 +150,13 @@ Simply select `3. Open Topology Documentation` from the Main Menu. <br>
 AVD-Helper will create the miniserver container and then provide access information once operational. <br>
 The documents will be accessible from http://{CLAB_HOST_IP}:8080
 
+## Running ANTA Tests
+ANTA ([Arista Network Test Automation](https://anta.arista.com/stable/) is now included in the script <br>
+Simply select `4. Run ANTA Tests` from the Main Menu. <br>
+AVD-Helper will run the ansible playbook and let you know when it is done
+Reports are stored on the `./topologies/{SELECTED TOPOLOGY}/reports` folder.
+You can also use Option 3 to view the reports via the web server.
+
 # Factory Reset
 As AVD-Helper retains CVP Information (Type, Service Account) as well as DNS and NTP settings to avoid requiring them every time you start the script, there might come a time when you need to blow all that away and start again. <br>
 Selecting `6. Reset All Files` from the Main Menu will delete all supporting script generated files.
