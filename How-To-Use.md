@@ -153,8 +153,8 @@ The documents will be accessible from http://{CLAB_HOST_IP}:8080
 ## Running ANTA Tests
 ANTA ([Arista Network Test Automation](https://anta.arista.com/stable/) is now included in the script <br>
 Simply select `4. Run ANTA Tests` from the Main Menu. <br>
-AVD-Helper will run the ansible playbook and let you know when it is done
-Reports are stored on the `./topologies/{SELECTED TOPOLOGY}/reports` folder.
+AVD-Helper will run the ansible playbook and let you know when it is done. <br>
+Reports are stored on the `./topologies/{SELECTED TOPOLOGY}/reports` folder. <br>
 You can also use Option 3 to view the reports via the web server.
 
 # Factory Reset
